@@ -1212,7 +1212,25 @@
    "lighthouse_seo": 100,
    "live_check": "WebFetch and curl cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
    "notes": "Video 47.3 s (voice 42.8 s). YouTube IDs read from Zoho Social's YouTube feed. Voice QC low scores only from digit normalisation and respellings (45, ERP, zudoworks.com); final transcript matched. Instagram and Facebook Reel calls returned Bad Gateway but both executions succeeded (checked in Make; no retry). Build: date-stamp churn on unrelated pages reverted; only source and the two article pages committed. Local http.server blocked by sandbox policy; page checked in Playwright with files served from disk.",
-   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled"
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-11-29",
+    "links": 10,
+    "page_commit": "8a9d0186"
+   },
+   "permalinks": {
+    "instagram_reel": "https://www.instagram.com/reel/DgSJxhIIoKo/",
+    "facebook_reel": "https://www.facebook.com/reel/1534727878573893/",
+    "linkedin_page": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532406122125688832",
+    "linkedin_profile": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532406188370505728",
+    "instagram_carousel": "https://www.instagram.com/p/DgSX_5YjRax/",
+    "facebook_carousel": "https://www.facebook.com/122101071603452243/posts/122129202585452243",
+    "linkedin_page_carousel": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532444465718833152",
+    "linkedin_profile_carousel": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532452017777127424",
+    "threads": "https://www.threads.com/@zudo_works/post/DgSl2MyDQs7",
+    "mastodon": "https://mastodon.social/@zudoworks/117694916580498840"
+   }
   }
  ],
  "runs": [
@@ -1295,6 +1313,11 @@
    "date": "2026-11-28",
    "time_ist": "16:4x-17:1x",
    "result": "wave for what-is-zoho-one (released 2026-11-28 night); back-filled 10 links for how-to-set-up-zoho-crm; capacity-planning-manufacturing skipped; no people images (HF quota)"
+  },
+  {
+   "date": "2026-11-29",
+   "time_ist": "16:4x-17:1x",
+   "result": "Sunday: no wave (no build, no posting); back-filled 10 links for what-is-zoho-one (Lighthouse mobile SEO 100). fifo-vs-weighted-average-vs-standard-cost (2026-11-28 evening) and mrp-calculation (2026-11-29 night) left unprocessed for Monday"
   }
  ],
  "skipped": [
