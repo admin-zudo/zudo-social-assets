@@ -1,0 +1,11 @@
+[{"t":1.0,"type":"pop","gain":0.35},
+{"t":4.84,"type":"pop","gain":0.3},{"t":5.04,"type":"pop","gain":0.3},{"t":5.94,"type":"swoosh","gain":0.3},
+{"t":9.12,"type":"tick","gain":0.25},{"t":10.22,"type":"pop","gain":0.3},{"t":10.72,"type":"pop","gain":0.3},{"t":11.22,"type":"pop","gain":0.3},
+{"t":14.98,"type":"swoosh","gain":0.3},{"t":15.88,"type":"pop","gain":0.3},{"t":16.38,"type":"ding","gain":0.3},
+{"t":19.5,"type":"pop","gain":0.3},{"t":19.8,"type":"pop","gain":0.3},{"t":20.1,"type":"pop","gain":0.3},
+{"t":21.0,"type":"tick","gain":0.25},{"t":21.4,"type":"tick","gain":0.25},{"t":21.8,"type":"tick","gain":0.25},{"t":22.2,"type":"tick","gain":0.25},{"t":22.6,"type":"tick","gain":0.25},{"t":23.2,"type":"impact","gain":0.35},
+{"t":26.9,"type":"pop","gain":0.3},{"t":29.1,"type":"pop","gain":0.3},
+{"t":32.54,"type":"pop","gain":0.3},{"t":33.0,"type":"tick","gain":0.2},{"t":33.4,"type":"tick","gain":0.2},{"t":34.04,"type":"pop","gain":0.3},
+{"t":37.82,"type":"pop","gain":0.3},{"t":38.42,"type":"pop","gain":0.3},{"t":39.02,"type":"pop","gain":0.3},{"t":39.52,"type":"ding","gain":0.3},
+{"t":39.9,"type":"riser","gain":0.35},
+{"t":41.65,"type":"pop","gain":0.3},{"t":41.83,"type":"pop","gain":0.3},{"t":42.01,"type":"pop","gain":0.3},{"t":42.65,"type":"ding","gain":0.3}]

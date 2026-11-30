@@ -1,0 +1,17 @@
+0.80 | said: Sin seven Core or Unleashed? | heard: since 7-core or Unleashed.
+1.00 | said: Here is where they really differ. | heard: Here is where they really differ.
+1.00 | said: Both are inventory systems first. | heard: Both are inventory systems first.
+1.00 | said: Production sits on top. | heard: Production sits on top.
+0.93 | said: Sin seven Core puts assembly, bills of materials and batch tracking on every plan. | heard: Syn 7 Core puts assembly, bills of materials and batch tracking on every plan.
+0.88 | said: Unleashed leaves bills of materials out of Lite. | heard: Unleashed leaves bills of materials out of light.
+1.00 | said: Production is included on Pro. | heard: Production is included on Pro.
+1.00 | said: Need production orders and capacity scheduling? | heard: need production orders and capacity scheduling.
+0.90 | said: That is Sin seven Core's advanced add-on, from Pro. | heard: that is SYN 7 Core's advanced add-on from Pro.
+1.00 | said: Users. | heard: users.
+0.88 | said: Sin seven Core includes five, ten or fifteen. | heard: Sin 7 core includes 5, 10 or 15.
+1.00 | said: Unleashed includes three or five. | heard: Unleashed includes three or five.
+1.00 | said: Orders. | heard: Orders
+1.00 | said: Sin seven Core counts them a year. | heard: Sin 7 core counts them a year.
+1.00 | said: Unleashed counts them a month. | heard: Unleashed counts them a month.
+1.00 | said: Before you sign, run a mock recall in the free trial. | heard: Before you sign, run a mock recall in the free trial.
+0.62 | said: Read the full comparison at Zoo doe works dot com. | heard: Read the full comparison at zudoworks.com

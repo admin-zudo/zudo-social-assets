@@ -1,0 +1,40 @@
+{
+"lines": [
+{
+"say": "Sin seven Core or Unleashed? Here is where they really differ.",
+"show": "Cin7 Core or Unleashed? Here's where they really differ."
+},
+{
+"say": "Both are inventory systems first. Production sits on top.",
+"show": "Both are inventory systems first. Production sits on top."
+},
+{
+"say": "Sin seven Core puts assembly, bills of materials and batch tracking on every plan.",
+"show": "Cin7 Core puts assembly, BOMs and batch tracking on every plan."
+},
+{
+"say": "Unleashed leaves bills of materials out of Lite. Production is included on Pro.",
+"show": "Unleashed leaves BOMs out of Lite. Production is included on Pro."
+},
+{
+"say": "Need production orders and capacity scheduling? That is Sin seven Core's advanced add-on, from Pro.",
+"show": "Need production orders and capacity scheduling? That's Cin7 Core's advanced add-on, from Pro."
+},
+{
+"say": "Users. Sin seven Core includes five, ten or fifteen. Unleashed includes three or five.",
+"show": "Users: Cin7 Core includes 5, 10 or 15. Unleashed includes 3 or 5."
+},
+{
+"say": "Orders. Sin seven Core counts them a year. Unleashed counts them a month.",
+"show": "Orders: Cin7 Core counts them a year. Unleashed counts them a month."
+},
+{
+"say": "Before you sign, run a mock recall in the free trial.",
+"show": "Before you sign, run a mock recall in the free trial."
+},
+{
+"say": "Read the full comparison at Zoo doe works dot com.",
+"show": "Read the full comparison at zudoworks.com"
+}
+]
+}
