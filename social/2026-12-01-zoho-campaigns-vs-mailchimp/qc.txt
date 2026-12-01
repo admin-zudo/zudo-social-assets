@@ -1,0 +1,16 @@
+1.00 | said: Zoho Campaigns or Mailchimp? | heard: Zoho campaigns or MailChimp
+1.00 | said: Check three things first. | heard: Check three things first.
+1.00 | said: One: the free plan. | heard: 1 The Free Plan
+0.75 | said: Zoho gives you five hundred contacts, two thousand emails a month, five users. | heard: Zoho gives you 500 contacts, 2,000 emails a month, 5 users.
+0.67 | said: Mailchimp Free: two hundred and fifty contacts, five hundred emails a month, one seat. | heard: MailChimp-free 250 contacts, 500 emails a month, one seat.
+0.67 | said: Two: your country. | heard: to your country.
+0.84 | said: Mailchimp lists no SMS or WhatsApp for New Zealand. | heard: Male Chimp lists no SMS or WhatsApp for New Zealand.
+1.00 | said: WhatsApp is missing in the US too. | heard: WhatsApp is missing in the US too.
+1.00 | said: Zoho puts SMS and WhatsApp on every paid plan, with credits. | heard: Zoho puts SMS and WhatsApp on every paid plan with credits.
+1.00 | said: Three: your customer data. | heard: Three your customer data.
+1.00 | said: Run Zoho CRM? | heard: Run Zoho CRM.
+0.80 | said: Campaigns syncs with it live. | heard: Campaign syncs with it live.
+0.86 | said: Selling on Shopify, with QuickBooks or Zero? | heard: Selling on Shopify with QuickBooks or Xero.
+1.00 | said: Mailchimp is built for that. | heard: MailChimp is built for that.
+1.00 | said: Choose by your CRM, your store and your customers' country. | heard: Choose by your CRM, your store, and your customer's country.
+0.62 | said: Read the full comparison at Zoo doe works dot com. | heard: Read the full comparison at zudoworks.com

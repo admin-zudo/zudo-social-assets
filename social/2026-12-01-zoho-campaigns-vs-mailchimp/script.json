@@ -1,0 +1,40 @@
+{
+ "lines": [
+  {
+   "say": "Zoho Campaigns or Mailchimp? Check three things first.",
+   "show": "Zoho Campaigns or Mailchimp? Check three things first."
+  },
+  {
+   "say": "One: the free plan. Zoho gives you five hundred contacts, two thousand emails a month, five users.",
+   "show": "One: the free plan. Zoho gives you 500 contacts, 2,000 emails a month, 5 users."
+  },
+  {
+   "say": "Mailchimp Free: two hundred and fifty contacts, five hundred emails a month, one seat.",
+   "show": "Mailchimp Free: 250 contacts, 500 emails a month, one seat."
+  },
+  {
+   "say": "Two: your country. Mailchimp lists no SMS or WhatsApp for New Zealand. WhatsApp is missing in the US too.",
+   "show": "Two: your country. Mailchimp lists no SMS or WhatsApp for New Zealand. WhatsApp is missing in the US too."
+  },
+  {
+   "say": "Zoho puts SMS and WhatsApp on every paid plan, with credits.",
+   "show": "Zoho puts SMS and WhatsApp on every paid plan, with credits."
+  },
+  {
+   "say": "Three: your customer data. Run Zoho CRM? Campaigns syncs with it live.",
+   "show": "Three: your customer data. Run Zoho CRM? Campaigns syncs with it live."
+  },
+  {
+   "say": "Selling on Shopify, with QuickBooks or Zero? Mailchimp is built for that.",
+   "show": "Selling on Shopify, with QuickBooks or Xero? Mailchimp is built for that."
+  },
+  {
+   "say": "Choose by your CRM, your store and your customers' country.",
+   "show": "Choose by your CRM, your store and your customers' country."
+  },
+  {
+   "say": "Read the full comparison at Zoo doe works dot com.",
+   "show": "Read the full comparison at zudoworks.com"
+  }
+ ]
+}
