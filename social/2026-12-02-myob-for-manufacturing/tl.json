@@ -1,0 +1,47 @@
+[
+ {
+  "text": "Can MYOB run your workshop? It depends which MYOB you're on.",
+  "start": 0.35,
+  "end": 5.07
+ },
+ {
+  "text": "Lite and Pro run in the browser. They can't build items at all.",
+  "start": 5.51,
+  "end": 9.26
+ },
+ {
+  "text": "The AccountRight desktop app can. Auto-Build turns components into a finished product.",
+  "start": 9.7,
+  "end": 14.89
+ },
+ {
+  "text": "But it's one flat list per product, and it needs a Windows computer.",
+  "start": 15.33,
+  "end": 18.99
+ },
+ {
+  "text": "Example: to build 10 cabinets, 20 sheets, 40 hinges and 10 handles go out.",
+  "start": 19.43,
+  "end": 24.98
+ },
+ {
+  "text": "What's missing? Labour, work in progress and sub-assemblies. The cost is material only.",
+  "start": 25.42,
+  "end": 31.16
+ },
+ {
+  "text": "Need work orders and planning? That's MYOB Acumatica.",
+  "start": 31.6,
+  "end": 35.74
+ },
+ {
+  "text": "Or an add-on that really links to MYOB. Several well-known apps don't.",
+  "start": 36.18,
+  "end": 41.0
+ },
+ {
+  "text": "Read the full guide at zudoworks.com",
+  "start": 41.44,
+  "end": 44.03
+ }
+]

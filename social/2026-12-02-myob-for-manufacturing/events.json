@@ -1,0 +1,8 @@
+[{"t":6.3,"type":"pop"},{"t":7.4,"type":"swoosh"},{"t":7.7,"type":"swoosh"},{"t":8.0,"type":"swoosh"},
+{"t":10.7,"type":"pop"},{"t":10.95,"type":"pop"},{"t":11.2,"type":"pop"},{"t":12.3,"type":"ding","gain":0.25},
+{"t":16.0,"type":"tick"},{"t":16.3,"type":"tick"},{"t":16.6,"type":"tick"},{"t":17.4,"type":"pop"},
+{"t":20.4,"type":"tick"},{"t":20.6,"type":"tick"},{"t":21.0,"type":"tick"},{"t":21.2,"type":"tick"},{"t":21.6,"type":"tick"},{"t":21.8,"type":"tick"},{"t":22.8,"type":"ding","gain":0.25},
+{"t":26.4,"type":"swoosh"},{"t":26.95,"type":"swoosh"},{"t":27.5,"type":"swoosh"},{"t":29.1,"type":"pop"},
+{"t":32.9,"type":"pop"},{"t":33.2,"type":"pop"},{"t":33.5,"type":"pop"},{"t":33.8,"type":"pop"},
+{"t":37.0,"type":"pop"},{"t":37.4,"type":"pop"},{"t":38.0,"type":"impact","gain":0.3},{"t":38.8,"type":"pop"},{"t":39.05,"type":"pop"},{"t":39.3,"type":"pop"},
+{"t":40.0,"type":"riser","gain":0.25},{"t":42.2,"type":"pop"},{"t":42.4,"type":"pop"},{"t":42.6,"type":"pop"}]

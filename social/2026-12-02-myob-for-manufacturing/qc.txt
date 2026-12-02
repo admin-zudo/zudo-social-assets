@@ -1,0 +1,17 @@
+0.62 | said: Can M Y O B run your workshop? | heard: Can MYOB run your workshop?
+1.00 | said: It depends which M Y O B you're on. | heard: It depends which M-Y-O-B you're on.
+1.00 | said: Lite and Pro run in the browser. | heard: Lite and Pro run in the browser.
+1.00 | said: They can't build items at all. | heard: They can't build items at all.
+1.00 | said: The Account Right desktop app can. | heard: the account right desktop app can
+0.80 | said: Auto Build turns components into a finished product. | heard: AutoBuild turns components into a finished product.
+1.00 | said: But it's one flat list per product, and it needs a Windows computer. | heard: but it's one flat list per product and it needs a Windows computer.
+1.00 | said: Example. | heard: Example
+0.85 | said: To build ten cabinets: twenty sheets, forty hinges and ten handles go out. | heard: To build 10 cabinets, 20 sheets, 40 hinges and 10 handles go out.
+1.00 | said: What's missing? | heard: What's missing?
+0.62 | said: Labour, work in progress, and sub assemblies. | heard: labor work in progress and subassemblies.
+1.00 | said: The cost is material only. | heard: The cost is material only.
+1.00 | said: Need work orders and planning? | heard: need work orders and planning.
+0.83 | said: That's M Y O B Acumatica. | heard: That's M-Y-O-B-Ecumatica.
+0.76 | said: Or an add-on that really links to M Y O B. | heard: or an add-on that really links to MYOB.
+1.00 | said: Several well known apps don't. | heard: Several well-known apps don't.
+0.67 | said: Read the full guide at zudo works dot com. | heard: Read the full guide at zutoworks.com

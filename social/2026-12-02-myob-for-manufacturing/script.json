@@ -1,0 +1,11 @@
+{"lines":[
+{"say":"Can M Y O B run your workshop? It depends which M Y O B you're on.","show":"Can MYOB run your workshop? It depends which MYOB you're on."},
+{"say":"Lite and Pro run in the browser. They can't build items at all.","show":"Lite and Pro run in the browser. They can't build items at all."},
+{"say":"The Account Right desktop app can. Auto Build turns components into a finished product.","show":"The AccountRight desktop app can. Auto-Build turns components into a finished product."},
+{"say":"But it's one flat list per product, and it needs a Windows computer.","show":"But it's one flat list per product, and it needs a Windows computer."},
+{"say":"Example. To build ten cabinets: twenty sheets, forty hinges and ten handles go out.","show":"Example: to build 10 cabinets, 20 sheets, 40 hinges and 10 handles go out."},
+{"say":"What's missing? Labour, work in progress, and sub assemblies. The cost is material only.","show":"What's missing? Labour, work in progress and sub-assemblies. The cost is material only."},
+{"say":"Need work orders and planning? That's M Y O B Acumatica.","show":"Need work orders and planning? That's MYOB Acumatica."},
+{"say":"Or an add-on that really links to M Y O B. Several well known apps don't.","show":"Or an add-on that really links to MYOB. Several well-known apps don't."},
+{"say":"Read the full guide at zudo works dot com.","show":"Read the full guide at zudoworks.com"}
+]}
