@@ -1,0 +1,47 @@
+[
+ {
+  "text": "Built a Zia Agent? Your sales team still can't find it.",
+  "start": 0.35,
+  "end": 4.13
+ },
+ {
+  "text": "Building it doesn't put it in Zoho CRM. Here are the five steps.",
+  "start": 4.57,
+  "end": 8.86
+ },
+ {
+  "text": "One. Build it in Agent Studio, with a role, clear instructions and a model.",
+  "start": 9.3,
+  "end": 14.2
+ },
+ {
+  "text": "Two. Ground it. A short knowledge base, and the fewest tools that do the job.",
+  "start": 14.64,
+  "end": 19.87
+ },
+ {
+  "text": "Add guardrails. If a guardrail and an instruction conflict, the guardrail wins.",
+  "start": 20.31,
+  "end": 25.02
+ },
+ {
+  "text": "Three. Test it on real record IDs, including the awkward ones.",
+  "start": 25.46,
+  "end": 29.94
+ },
+ {
+  "text": "Four. Deploy it by connection, or as a digital employee with its own user.",
+  "start": 30.38,
+  "end": 35.23
+ },
+ {
+  "text": "Five. In Setup, Zia, Agents, pick the profiles. Then add a button or a workflow.",
+  "start": 35.67,
+  "end": 41.17
+ },
+ {
+  "text": "Read the full guide at zudoworks.com",
+  "start": 41.61,
+  "end": 44.19
+ }
+]
