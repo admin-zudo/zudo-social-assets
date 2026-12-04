@@ -1,0 +1,52 @@
+[
+ {
+  "text": "One wrong index can stop your whole Deluge script.",
+  "start": 0.35,
+  "end": 3.21
+ },
+ {
+  "text": "Deluge has three types for groups of values. Lists, maps and collections.",
+  "start": 3.65,
+  "end": 8.06
+ },
+ {
+  "text": "A list keeps its order, and it counts from zero, not one.",
+  "start": 8.5,
+  "end": 11.7
+ },
+ {
+  "text": "Ask for an index that isn't there, and you get a runtime error.",
+  "start": 12.14,
+  "end": 15.56
+ },
+ {
+  "text": "Maps are quieter. A missing key just returns null, and the script carries on.",
+  "start": 16.0,
+  "end": 20.8
+ },
+ {
+  "text": "Keys are case-sensitive too. \"Stage\" with a capital S is a different key.",
+  "start": 21.24,
+  "end": 25.63
+ },
+ {
+  "text": "So guard every read with containKey or ifNull.",
+  "start": 26.07,
+  "end": 28.97
+ },
+ {
+  "text": "Add a list with add, and it nests inside. Use addAll to merge.",
+  "start": 29.41,
+  "end": 33.38
+ },
+ {
+  "text": "And distinct can keep a repeat when text and numbers are mixed.",
+  "start": 33.82,
+  "end": 37.15
+ },
+ {
+  "text": "Read the full guide at zudoworks.com",
+  "start": 37.59,
+  "end": 40.32
+ }
+]

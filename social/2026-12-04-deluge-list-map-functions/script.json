@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "say": "One wrong index can stop your whole Deluge script.",
+   "show": "One wrong index can stop your whole Deluge script."
+  },
+  {
+   "say": "Deluge has three types for groups of values. Lists, maps and collections.",
+   "show": "Deluge has three types for groups of values. Lists, maps and collections."
+  },
+  {
+   "say": "A list keeps its order, and it counts from zero, not one.",
+   "show": "A list keeps its order, and it counts from zero, not one."
+  },
+  {
+   "say": "Ask for an index that isn't there, and you get a runtime error.",
+   "show": "Ask for an index that isn't there, and you get a runtime error."
+  },
+  {
+   "say": "Maps are quieter. A missing key just returns null, and the script carries on.",
+   "show": "Maps are quieter. A missing key just returns null, and the script carries on."
+  },
+  {
+   "say": "Keys are case sensitive too. Stage, with a capital S, is a different key.",
+   "show": "Keys are case-sensitive too. \"Stage\" with a capital S is a different key."
+  },
+  {
+   "say": "So guard every read with contain key, or if null.",
+   "show": "So guard every read with containKey or ifNull."
+  },
+  {
+   "say": "Add a list with add, and it nests inside. Use add all to merge.",
+   "show": "Add a list with add, and it nests inside. Use addAll to merge."
+  },
+  {
+   "say": "And distinct can keep a repeat when text and numbers are mixed.",
+   "show": "And distinct can keep a repeat when text and numbers are mixed."
+  },
+  {
+   "say": "Read the full guide at zoo doh works dot com.",
+   "show": "Read the full guide at zudoworks.com"
+  }
+ ]
+}
