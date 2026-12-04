@@ -17,7 +17,8 @@
   "https://zudoworks.com/insights/cin7-core-vs-unleashed/",
   "https://zudoworks.com/insights/zoho-campaigns-vs-mailchimp/",
   "https://zudoworks.com/insights/myob-for-manufacturing/",
-  "https://zudoworks.com/insights/zia-agents-zoho-crm-setup/"
+  "https://zudoworks.com/insights/zia-agents-zoho-crm-setup/",
+  "https://zudoworks.com/insights/deluge-list-map-functions/"
  ],
  "waves": [
   {
@@ -1554,6 +1555,83 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
    "notes": "Video 49 s (voice 44.6 s). Voice QC lows only from normalisation (Two/to, Zeeya/Zia, dot com); final transcript matched the script. YouTube description avoids > characters. Sandbox: python3.13 for pip packages, headless-shell 1255 symlinked to 1243, voice.py resample via scipy, bs4 needed by keep_dates under python3.13.",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-04",
+    "links": 4,
+    "commit": "2d49cba8",
+    "note": "Reels and LinkedIn videos only: all 7 Zoho carousels scheduled for 3 Dec stayed 'unpublished' in Zoho Social (never posted); Arun alerted on Telegram"
+   },
+   "zoho_carousels_published": false
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "deluge-list-map-functions",
+   "url": "https://zudoworks.com/insights/deluge-list-map-functions/",
+   "released_at": "2026-12-04T02:53:40+05:30",
+   "assets": "social/2026-12-04-deluge-list-map-functions/",
+   "assets_commit": "305a4cb",
+   "youtube": {
+    "video": "y3mfKt347hU",
+    "short": "EWoU2PHUGq8"
+   },
+   "page_video_added": true,
+   "page_commit": "89a2fff7",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "bc848a1f75fb480784c6a77855715fdc",
+     "note": "SUCCESS (Bad Gateway on call, confirmed in executions); permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "8c02dc5dabba4057980c22340617ba46",
+     "note": "SUCCESS (Bad Gateway on call, confirmed in executions); permalink at back-fill"
+    },
+    "linkedin_page": {
+     "execution": "749c472e4bd84e2386ba69605631d919",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_profile": {
+     "execution": "fcfbf9b7df2243698e1fd3575f6770c9",
+     "note": "SUCCESS; permalink at back-fill"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000145007",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000143011",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000143021",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000145017",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000145027",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000144006",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000146004",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover; call_to_action rejected by validate (EXTRA_KEY_FOUND_IN_JSON)"
+    }
+   },
+   "geo_tags": "none (getSocialGeolocations returned REQUIRED_PARAM_MISSING)",
+   "people_images": "4 fresh people images (Hugging Face); Reels use the no-people render",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
+   "notes": "Video 45.3 s (voice 40.8 s). Carousel media sent WITHOUT alt_text this time (3 Dec schedules with alt_text never published; 2 Dec without it did). Check at back-fill whether today's carousels published. Sandbox: deepen officemaintenance history (git fetch --depth=3000) before build so keep_dates works; sitemap.xml and zoho-health-check/ build output restored, not committed.",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
    "backfill_done": false
   }
  ],
@@ -1662,6 +1740,11 @@
    "date": "2026-12-03",
    "time_ist": "16:48-17:15",
    "result": "wave for zia-agents-zoho-crm-setup (released 2026-12-03 night); back-filled 10 links for myob-for-manufacturing; bend-allowance-formula skipped (one wave per day)"
+  },
+  {
+   "date": "2026-12-04",
+   "time_ist": "16:48-17:15",
+   "result": "wave for deluge-list-map-functions (released 2026-12-04 night); back-filled 4 links for zia-agents-zoho-crm-setup; its 7 Zoho carousels never published (alerted); non-conformance-report skipped (one wave per day)"
   }
  ],
  "skipped": [
@@ -1774,6 +1857,11 @@
    "url": "https://zudoworks.com/insights/bend-allowance-formula/",
    "released_at": "2026-12-02T17:56:55+05:30",
    "reason": "not the newest unprocessed release on 2026-12-03; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/non-conformance-report/",
+   "released_at": "2026-12-03T18:05:35+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-04; one wave per day"
   }
  ]
 }
