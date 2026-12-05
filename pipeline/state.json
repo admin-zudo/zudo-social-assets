@@ -18,7 +18,8 @@
   "https://zudoworks.com/insights/zoho-campaigns-vs-mailchimp/",
   "https://zudoworks.com/insights/myob-for-manufacturing/",
   "https://zudoworks.com/insights/zia-agents-zoho-crm-setup/",
-  "https://zudoworks.com/insights/deluge-list-map-functions/"
+  "https://zudoworks.com/insights/deluge-list-map-functions/",
+  "https://zudoworks.com/insights/zoho-ai-chatbot/"
  ],
  "waves": [
   {
@@ -1632,6 +1633,87 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
    "notes": "Video 45.3 s (voice 40.8 s). Carousel media sent WITHOUT alt_text this time (3 Dec schedules with alt_text never published; 2 Dec without it did). Check at back-fill whether today's carousels published. Sandbox: deepen officemaintenance history (git fetch --depth=3000) before build so keep_dates works; sitemap.xml and zoho-health-check/ build output restored, not committed.",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-05",
+    "links": 8,
+    "commit": "4cb1f7bf",
+    "note": "Reels, LinkedIn page and profile videos, Facebook and LinkedIn profile carousels, Threads, Mastodon added; Google Business published (no permalink line added, as before). Instagram and LinkedIn page carousels for 4 Dec do not appear in published posts."
+   },
+   "zoho_carousels_published": "partial: facebook, linkedin_profile, threads, mastodon, google_business published; instagram and linkedin_page not found"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "zoho-ai-chatbot",
+   "url": "https://zudoworks.com/insights/zoho-ai-chatbot/",
+   "released_at": "2026-12-05T02:54:55+05:30",
+   "assets": "social/2026-12-05-zoho-ai-chatbot/",
+   "assets_commit": "f114f2e",
+   "youtube": {
+    "video": "IGTMke7qZqI",
+    "short": "80yv2NisaxA",
+    "executions": [
+     "0e9e71df82be44668350b93812f9833b",
+     "1832b6b2a6b0406e8f2601eb8fd9f728"
+    ]
+   },
+   "page_video_added": true,
+   "page_commit": "4cb1f7bf",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "85cb9e308ae34b27891e432b622ab2ed",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "5c2f3db921a848a892b962a634e21843",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_page": {
+     "execution": "26244c8fae93459cbe1f67949827b622",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_profile": {
+     "execution": "da703798b99f40e4a4ef91a831033e36",
+     "note": "SUCCESS; permalink at back-fill"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000145044",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000146015",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000143035",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000144022",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000146025",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000145054",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000143045",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover"
+    }
+   },
+   "geo_tags": "none (getSocialGeolocations returned REQUIRED_PARAM_MISSING)",
+   "people_images": "4 fresh people images (Hugging Face); Reels use the no-people render",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
+   "notes": "Video 44.1 s (voice 39.6 s). Video IDs found through Zoho Social getSocialPublishedPosts network youtube (Make run returns no outputs). Carousels sent without alt_text. Sandbox: torch replaced by scipy resample in voice.py; headless shell 1255 symlinked to 1243; sitemap.xml and zoho-health-check/ build output restored, not committed.",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
    "backfill_done": false
   }
  ],
@@ -1745,6 +1827,11 @@
    "date": "2026-12-04",
    "time_ist": "16:48-17:15",
    "result": "wave for deluge-list-map-functions (released 2026-12-04 night); back-filled 4 links for zia-agents-zoho-crm-setup; its 7 Zoho carousels never published (alerted); non-conformance-report skipped (one wave per day)"
+  },
+  {
+   "date": "2026-12-05",
+   "time_ist": "16:48-17:20",
+   "result": "wave for zoho-ai-chatbot (released 2026-12-05 night); back-filled 8 links for deluge-list-map-functions (its Instagram and LinkedIn page carousels never published); zoho-fsm-vs-jobber skipped (one wave per day)"
   }
  ],
  "skipped": [
@@ -1862,6 +1949,11 @@
    "url": "https://zudoworks.com/insights/non-conformance-report/",
    "released_at": "2026-12-03T18:05:35+05:30",
    "reason": "not the newest unprocessed release on 2026-12-04; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/zoho-fsm-vs-jobber/",
+   "released_at": "2026-12-04T17:56:11+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-05; one wave per day"
   }
  ]
 }
