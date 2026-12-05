@@ -1,0 +1,47 @@
+[
+ {
+  "text": "A Zoho chatbot can mean four different things.",
+  "start": 0.35,
+  "end": 2.91
+ },
+ {
+  "text": "Zobot is the chatbot, built into Zoho SalesIQ.",
+  "start": 3.35,
+  "end": 6.91
+ },
+ {
+  "text": "One. A codeless flow. Set paths, great for leads and bookings.",
+  "start": 7.35,
+  "end": 11.81
+ },
+ {
+  "text": "Two. Answer Bot. Generative answers from your own articles.",
+  "start": 12.25,
+  "end": 16.69
+ },
+ {
+  "text": "If your articles don't cover a question, it won't answer.",
+  "start": 17.13,
+  "end": 20.14
+ },
+ {
+  "text": "Three. Bring your own model, from Anthropic, OpenAI, Google or DeepSeek.",
+  "start": 20.58,
+  "end": 25.65
+ },
+ {
+  "text": "Four. Zia Agents. They reason through the chat, and use tools.",
+  "start": 26.09,
+  "end": 30.6
+ },
+ {
+  "text": "But no handover to a person by default. Add that tool first.",
+  "start": 31.04,
+  "end": 34.92
+ },
+ {
+  "text": "Start light. Read the full guide at zudoworks.com",
+  "start": 35.36,
+  "end": 39.13
+ }
+]
