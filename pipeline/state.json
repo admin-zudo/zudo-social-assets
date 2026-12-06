@@ -1714,7 +1714,14 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
    "notes": "Video 44.1 s (voice 39.6 s). Video IDs found through Zoho Social getSocialPublishedPosts network youtube (Make run returns no outputs). Carousels sent without alt_text. Sandbox: torch replaced by scipy resample in voice.py; headless shell 1255 symlinked to 1243; sitemap.xml and zoho-health-check/ build output restored, not committed.",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
-   "backfill_done": false
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-06",
+    "links": 10,
+    "commit": "5076a418",
+    "note": "Sunday back-fill: Reels, LinkedIn page and profile videos, all four carousels (Instagram, Facebook, LinkedIn page, LinkedIn profile), Threads and Mastodon added; Google Business published (no permalink line, as before). Lighthouse mobile SEO 100, no failed SEO checks; live fetch blocked from sandbox."
+   },
+   "zoho_carousels_published": true
   }
  ],
  "runs": [
@@ -1832,6 +1839,11 @@
    "date": "2026-12-05",
    "time_ist": "16:48-17:20",
    "result": "wave for zoho-ai-chatbot (released 2026-12-05 night); back-filled 8 links for deluge-list-map-functions (its Instagram and LinkedIn page carousels never published); zoho-fsm-vs-jobber skipped (one wave per day)"
+  },
+  {
+   "date": "2026-12-06",
+   "time_ist": "16:48-17:15",
+   "result": "Sunday: no wave (no build, no posting); back-filled 10 links for zoho-ai-chatbot (all 7 carousels published; Lighthouse mobile SEO 100). zoho-consultant-usa-local-or-remote (2026-12-05 evening) and zoho-crm-for-manufacturing (2026-12-06 night) left unprocessed for Monday"
   }
  ],
  "skipped": [
