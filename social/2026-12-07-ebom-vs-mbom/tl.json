@@ -1,0 +1,42 @@
+[
+ {
+  "text": "EBOM vs MBOM. Same product, two lists.",
+  "start": 0.35,
+  "end": 3.66
+ },
+ {
+  "text": "The engineering BOM is the product as designed, owned by engineering.",
+  "start": 4.1,
+  "end": 8.26
+ },
+ {
+  "text": "The manufacturing BOM is the product as it's built, owned by production.",
+  "start": 8.7,
+  "end": 12.84
+ },
+ {
+  "text": "Plan from the CAD export, and you buy panels nobody sells, and miss the wire and cartons.",
+  "start": 13.28,
+  "end": 18.97
+ },
+ {
+  "text": "So the MBOM swaps parts for raw material, and adds consumables, packaging and phantom kits.",
+  "start": 19.41,
+  "end": 25.04
+ },
+ {
+  "text": "Next, put scrap where the loss happens. Example: 50 enclosures need 73.5 m of gasket, not 70.",
+  "start": 25.48,
+  "end": 32.48
+ },
+ {
+  "text": "Keep both in step, with revisions, one change request, and production sign-off.",
+  "start": 32.92,
+  "end": 37.38
+ },
+ {
+  "text": "Get the worked example and the checklist at zudoworks.com",
+  "start": 37.82,
+  "end": 41.51
+ }
+]

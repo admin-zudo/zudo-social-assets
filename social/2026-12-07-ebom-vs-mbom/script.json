@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "say": "E-bom versus M-bom. Same product, two lists.",
+   "show": "EBOM vs MBOM. Same product, two lists."
+  },
+  {
+   "say": "The engineering bom is the product as designed, owned by engineering.",
+   "show": "The engineering BOM is the product as designed, owned by engineering."
+  },
+  {
+   "say": "The manufacturing bom is the product as it's built, owned by production.",
+   "show": "The manufacturing BOM is the product as it's built, owned by production."
+  },
+  {
+   "say": "Plan from the CAD export, and you buy panels nobody sells, and miss the wire and cartons.",
+   "show": "Plan from the CAD export, and you buy panels nobody sells, and miss the wire and cartons."
+  },
+  {
+   "say": "So the M-bom swaps parts for raw material, and adds consumables, packaging and phantom kits.",
+   "show": "So the MBOM swaps parts for raw material, and adds consumables, packaging and phantom kits."
+  },
+  {
+   "say": "Next, put scrap where the loss happens. Fifty enclosures need seventy three and a half metres of gasket, not seventy.",
+   "show": "Next, put scrap where the loss happens. Example: 50 enclosures need 73.5 m of gasket, not 70."
+  },
+  {
+   "say": "Keep both in step, with revisions, one change request, and production sign-off.",
+   "show": "Keep both in step, with revisions, one change request, and production sign-off."
+  },
+  {
+   "say": "Get the worked example and the checklist at zudo works dot com.",
+   "show": "Get the worked example and the checklist at zudoworks.com"
+  }
+ ]
+}
