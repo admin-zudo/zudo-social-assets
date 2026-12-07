@@ -19,7 +19,8 @@
   "https://zudoworks.com/insights/myob-for-manufacturing/",
   "https://zudoworks.com/insights/zia-agents-zoho-crm-setup/",
   "https://zudoworks.com/insights/deluge-list-map-functions/",
-  "https://zudoworks.com/insights/zoho-ai-chatbot/"
+  "https://zudoworks.com/insights/zoho-ai-chatbot/",
+  "https://zudoworks.com/insights/ebom-vs-mbom/"
  ],
  "waves": [
   {
@@ -1722,6 +1723,80 @@
     "note": "Sunday back-fill: Reels, LinkedIn page and profile videos, all four carousels (Instagram, Facebook, LinkedIn page, LinkedIn profile), Threads and Mastodon added; Google Business published (no permalink line, as before). Lighthouse mobile SEO 100, no failed SEO checks; live fetch blocked from sandbox."
    },
    "zoho_carousels_published": true
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "ebom-vs-mbom",
+   "url": "https://zudoworks.com/insights/ebom-vs-mbom/",
+   "released_at": "2026-12-07T02:55:33+05:30",
+   "assets": "social/2026-12-07-ebom-vs-mbom/",
+   "assets_commit": "85f24ca",
+   "youtube": {
+    "video": "89yz3jRHUbo",
+    "short": "lP_JCxTskXE",
+    "executions": [
+     "24970055c2c64e17b4c8b3a67c342dea",
+     "098e8b3f78464ee68afeea7521cc1572"
+    ]
+   },
+   "page_video_added": true,
+   "page_commit": "f71d433d",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "1212272c1b7f402f9ede281b966393a6",
+     "note": "SUCCESS (Bad Gateway on call, confirmed in executions); permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "dbd15710592d4127b68921e5d62604fa",
+     "note": "SUCCESS (Bad Gateway on call, confirmed in executions); permalink at back-fill"
+    },
+    "linkedin_page": {
+     "execution": "c505a1477fdb44f6b66a42b5283e948c",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_profile": {
+     "execution": "518b6e010d574b8087fb9198ffc70f93",
+     "note": "SUCCESS; permalink at back-fill"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000143058",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000146041",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000145068",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000144037",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000145078",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000146051",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000144047",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover; call_to_action rejected by validate (EXTRA_KEY_FOUND_IN_JSON)"
+    }
+   },
+   "geo_tags": "none (getSocialGeolocations returned REQUIRED_PARAM_MISSING)",
+   "people_images": "4 fresh people images (Hugging Face); Reels use the no-people render",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
+   "notes": "Video 46.4 s (voice 42.0 s). LinkedIn video captions carry the article link in the text (Make posts no first comment). voice.py QC: scipy resample instead of torch, and heard-text normalisation for BOM/bomb, digits and zudoworks.com. Headless shell 1255 symlinked to 1243. keep_dates did not restore date-only pages; they were restored with git checkout (only the article page and source committed).",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": false
   }
  ],
  "runs": [
@@ -1844,6 +1919,11 @@
    "date": "2026-12-06",
    "time_ist": "16:48-17:15",
    "result": "Sunday: no wave (no build, no posting); back-filled 10 links for zoho-ai-chatbot (all 7 carousels published; Lighthouse mobile SEO 100). zoho-consultant-usa-local-or-remote (2026-12-05 evening) and zoho-crm-for-manufacturing (2026-12-06 night) left unprocessed for Monday"
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "16:4x-17:2x",
+   "result": "wave for ebom-vs-mbom (released 2026-12-07 night); no back-fill due (zoho-ai-chatbot already back-filled 6 Dec); zoho-consultant-usa-local-or-remote, zoho-crm-for-manufacturing and manufacturing-routing skipped"
   }
  ],
  "skipped": [
@@ -1966,6 +2046,21 @@
    "url": "https://zudoworks.com/insights/zoho-fsm-vs-jobber/",
    "released_at": "2026-12-04T17:56:11+05:30",
    "reason": "not the newest unprocessed release on 2026-12-05; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/zoho-consultant-usa-local-or-remote/",
+   "released_at": "2026-12-05T17:54:08+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-07; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/zoho-crm-for-manufacturing/",
+   "released_at": "2026-12-06T02:56:22+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-07; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/manufacturing-routing/",
+   "released_at": "2026-12-06T17:50:53+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-07; one wave per day"
   }
  ]
 }
