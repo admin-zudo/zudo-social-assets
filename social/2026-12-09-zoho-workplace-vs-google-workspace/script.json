@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "say": "Zoho Workplace, or Google Workspace? The plan matters more than the brand.",
+   "show": "Zoho Workplace or Google Workspace? The plan matters more than the brand."
+  },
+  {
+   "say": "Storage first. Google pools two or five terabytes per user, on Standard and Plus.",
+   "show": "Storage first. Google pools 2 TB or 5 TB per user on Standard and Plus."
+  },
+  {
+   "say": "Zoho splits it. Thirty gigabytes of mail, plus ten of Work Drive, on Standard.",
+   "show": "Zoho splits it: 30 GB of mail plus 10 GB of WorkDrive on Standard."
+  },
+  {
+   "say": "Big meetings? Google Meet runs from one hundred to five hundred people, by plan.",
+   "show": "Big meetings? Google Meet runs from 100 to 500 people by plan."
+  },
+  {
+   "say": "Zeeya comes with every paid Zoho plan. Gemini in Docs and Sheets starts at Business Standard.",
+   "show": "Zia comes with every paid Zoho plan. Gemini in Docs and Sheets starts at Business Standard."
+  },
+  {
+   "say": "Data in the UK or Australia? Zoho has data centres in both. Google names the US and Europe.",
+   "show": "Data in the UK or Australia? Zoho has data centres in both. Google names the US and Europe."
+  },
+  {
+   "say": "Small team? Zoho Mail is free for up to five users. But no I map.",
+   "show": "Small team? Zoho Mail is free for up to five users. But no IMAP."
+  },
+  {
+   "say": "Which one fits your team? Read the full guide at zudo works dot com.",
+   "show": "Which one fits your team? Read the full guide at zudoworks.com."
+  }
+ ]
+}
