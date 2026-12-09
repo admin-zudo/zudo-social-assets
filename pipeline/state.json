@@ -21,7 +21,8 @@
         "https://zudoworks.com/insights/deluge-list-map-functions/",
         "https://zudoworks.com/insights/zoho-ai-chatbot/",
         "https://zudoworks.com/insights/ebom-vs-mbom/",
-        "https://zudoworks.com/insights/katana-alternatives/"
+        "https://zudoworks.com/insights/katana-alternatives/",
+        "https://zudoworks.com/insights/zoho-workplace-vs-google-workspace/"
     ],
     "waves": [
         {
@@ -1877,6 +1878,87 @@
             "lighthouse_seo": 100,
             "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
             "notes": "Video 45.5 s (voice 41.1 s). voice.py QC: scipy resample, character-level heard-text match. Headless shell 1255 symlinked to 1243. Only the article page and source committed; date-only pages restored with git checkout.",
+            "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+            "backfill_done": true,
+            "backfill": {
+                "date": "2026-12-09",
+                "links": 10,
+                "commit": "ee7c9f71",
+                "note": "Reels, LinkedIn page and profile videos, all four carousels, Threads and Mastodon added; Google Business has no permalink line, as before."
+            },
+            "zoho_carousels_published": true
+        },
+        {
+            "date": "2026-12-09",
+            "slug": "zoho-workplace-vs-google-workspace",
+            "url": "https://zudoworks.com/insights/zoho-workplace-vs-google-workspace/",
+            "released_at": "2026-12-09T02:50:43+05:30",
+            "assets": "social/2026-12-09-zoho-workplace-vs-google-workspace/",
+            "assets_commit": "6242c9e",
+            "youtube": {
+                "video": "X_hl-2e_bsM",
+                "short": "aGGCsm2LKSA",
+                "executions": [
+                    "dfb003546c6e42b49e55e5116036621e",
+                    "240bdc9cf94b4d25a1910f0826890090"
+                ]
+            },
+            "page_video_added": true,
+            "page_commit": "4e5ad8e6",
+            "make_posts": {
+                "instagram_reel": {
+                    "execution": "62682bddf8c9412cae4401ce22b3bd9f",
+                    "note": "SUCCESS (Bad Gateway on call, confirmed in executions); permalink at back-fill"
+                },
+                "facebook_reel": {
+                    "execution": "ff9edc0bf7764b10b561223073eb6945",
+                    "note": "SUCCESS (Bad Gateway on call, confirmed in executions); permalink at back-fill"
+                },
+                "linkedin_page": {
+                    "execution": "404926c41a45457788920973641f4a08",
+                    "note": "SUCCESS; permalink at back-fill"
+                },
+                "linkedin_profile": {
+                    "execution": "7e7b96e23c6741fc861ebd09b5198b61",
+                    "note": "SUCCESS; permalink at back-fill"
+                }
+            },
+            "zoho_schedules": {
+                "instagram": {
+                    "id": "426275000000153021",
+                    "time_ist": "19:05"
+                },
+                "linkedin_page": {
+                    "id": "426275000000153031",
+                    "time_ist": "19:35"
+                },
+                "linkedin_profile": {
+                    "id": "426275000000156036",
+                    "time_ist": "20:05"
+                },
+                "facebook": {
+                    "id": "426275000000156046",
+                    "time_ist": "20:35"
+                },
+                "threads": {
+                    "id": "426275000000156056",
+                    "time_ist": "21:05"
+                },
+                "mastodon": {
+                    "id": "426275000000153041",
+                    "time_ist": "21:35"
+                },
+                "google_business": {
+                    "id": "426275000000156066",
+                    "time_ist": "22:05",
+                    "note": "link_preview with amber cover"
+                }
+            },
+            "geo_tags": "none (getSocialGeolocations returned REQUIRED_PARAM_MISSING)",
+            "people_images": "4 fresh people images (Hugging Face Z-Image; one rejected for a laptop logo; ZeroGPU quota ran out once, three ElevenLabs Seedream images were generated as fallback but the proxy blocks their download, so Hugging Face was retried successfully); Reels use the no-people render",
+            "lighthouse_seo": 100,
+            "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, no failed SEO checks",
+            "notes": "Video 50.0 s (voice 45.5 s). voice.py QC: scipy resample and character-level heard-text match with number words. Headless shell 1255 symlinked to 1243. Only the article page and source committed; date-only and zoho-health-check build drift restored with git checkout.",
             "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
             "backfill_done": false
         }
