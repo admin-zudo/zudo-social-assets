@@ -1,0 +1,47 @@
+[
+ {
+  "text": "MRP or MRP II? Same letters, different questions.",
+  "start": 0.35,
+  "end": 4.47
+ },
+ {
+  "text": "MRP asks: what to buy and make, how many, and when?",
+  "start": 4.91,
+  "end": 8.15
+ },
+ {
+  "text": "It works from demand, bills of materials, stock and lead times.",
+  "start": 8.72,
+  "end": 12.33
+ },
+ {
+  "text": "Classic MRP assumes unlimited capacity. 60 hours of welding, for one welder?",
+  "start": 12.77,
+  "end": 18.57
+ },
+ {
+  "text": "MRP II keeps that plan, and asks: can the factory actually do it?",
+  "start": 19.14,
+  "end": 23.58
+ },
+ {
+  "text": "It adds a master schedule, capacity checks, shop-floor feedback and costs.",
+  "start": 24.15,
+  "end": 28.44
+ },
+ {
+  "text": "Example: 120 enclosures need 42 press brake hours. Only 26 are free.",
+  "start": 28.88,
+  "end": 35.51
+ },
+ {
+  "text": "MRP plans the steel. MRP II warns you, three weeks ahead.",
+  "start": 35.95,
+  "end": 40.32
+ },
+ {
+  "text": "Ignore the acronym. Read the full guide at zudoworks.com.",
+  "start": 40.76,
+  "end": 44.9
+ }
+]

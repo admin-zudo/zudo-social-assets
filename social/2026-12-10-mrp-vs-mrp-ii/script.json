@@ -1,0 +1,40 @@
+{
+ "lines": [
+  {
+   "say": "M R P, or M R P two? Same letters, different questions.",
+   "show": "MRP or MRP II? Same letters, different questions."
+  },
+  {
+   "say": "M R P asks: what to buy and make, how many, and when?",
+   "show": "MRP asks: what to buy and make, how many, and when?"
+  },
+  {
+   "say": "It works from demand, bills of materials, stock and lead times.",
+   "show": "It works from demand, bills of materials, stock and lead times."
+  },
+  {
+   "say": "Classic M R P assumes unlimited capacity. Sixty hours of welding, for one welder?",
+   "show": "Classic MRP assumes unlimited capacity. 60 hours of welding, for one welder?"
+  },
+  {
+   "say": "M R P two keeps that plan, and asks: can the factory actually do it?",
+   "show": "MRP II keeps that plan, and asks: can the factory actually do it?"
+  },
+  {
+   "say": "It adds a master schedule, capacity checks, shop floor feedback, and costs.",
+   "show": "It adds a master schedule, capacity checks, shop-floor feedback and costs."
+  },
+  {
+   "say": "Example. A hundred and twenty enclosures need forty two press brake hours. Only twenty six are free.",
+   "show": "Example: 120 enclosures need 42 press brake hours. Only 26 are free."
+  },
+  {
+   "say": "M R P plans the steel. M R P two warns you, three weeks ahead.",
+   "show": "MRP plans the steel. MRP II warns you, three weeks ahead."
+  },
+  {
+   "say": "Ignore the acronym. Read the full guide at zudo works dot com.",
+   "show": "Ignore the acronym. Read the full guide at zudoworks.com."
+  }
+ ]
+}
