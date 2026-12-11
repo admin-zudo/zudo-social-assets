@@ -1,0 +1,47 @@
+[
+ {
+  "text": "Zoho Campaigns changes on 14 December.",
+  "start": 0.35,
+  "end": 3.17
+ },
+ {
+  "text": "Sending from an unauthenticated domain, or a Gmail address? You're capped.",
+  "start": 3.61,
+  "end": 8.34
+ },
+ {
+  "text": "5,000 sends a day, per sender domain. Every plan, paid ones too.",
+  "start": 8.78,
+  "end": 13.35
+ },
+ {
+  "text": "Cross it and the campaign pauses. Workflow emails stop for the day.",
+  "start": 13.79,
+  "end": 17.84
+ },
+ {
+  "text": "Example: a 20,000-contact list takes four days to go out.",
+  "start": 18.28,
+  "end": 22.66
+ },
+ {
+  "text": "Bounces, spam placements and A/B tests all count.",
+  "start": 23.1,
+  "end": 26.02
+ },
+ {
+  "text": "The fix: four DNS records. SPF, DKIM, a custom return path and DMARC.",
+  "start": 26.46,
+  "end": 32.07
+ },
+ {
+  "text": "Scheduled campaigns pause too. Authenticate, then click Resume.",
+  "start": 32.51,
+  "end": 36.37
+ },
+ {
+  "text": "Do it before 14 December. Read the full guide at zudoworks.com.",
+  "start": 36.81,
+  "end": 41.5
+ }
+]

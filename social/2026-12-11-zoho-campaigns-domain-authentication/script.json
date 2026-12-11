@@ -1,0 +1,11 @@
+{"lines":[
+{"say":"Zoho Campaigns changes on fourteen December.","show":"Zoho Campaigns changes on 14 December."},
+{"say":"Sending from an unauthenticated domain, or a Gmail address? You're capped.","show":"Sending from an unauthenticated domain, or a Gmail address? You're capped."},
+{"say":"Five thousand sends a day, per sender domain. Every plan, paid ones too.","show":"5,000 sends a day, per sender domain. Every plan, paid ones too."},
+{"say":"Cross it, and the campaign pauses. Workflow emails stop for the day.","show":"Cross it and the campaign pauses. Workflow emails stop for the day."},
+{"say":"Example. A twenty thousand contact list takes four days to go out.","show":"Example: a 20,000-contact list takes four days to go out."},
+{"say":"Bounces, spam placements and A B tests all count.","show":"Bounces, spam placements and A/B tests all count."},
+{"say":"The fix: four D N S records. S P F, D kim, a custom return path, and D mark.","show":"The fix: four DNS records. SPF, DKIM, a custom return path and DMARC."},
+{"say":"Scheduled campaigns pause too. Authenticate, then click Resume.","show":"Scheduled campaigns pause too. Authenticate, then click Resume."},
+{"say":"Do it before fourteen December. Read the full guide at zudo works dot com.","show":"Do it before 14 December. Read the full guide at zudoworks.com."}
+]}
