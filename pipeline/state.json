@@ -24,7 +24,8 @@
   "https://zudoworks.com/insights/katana-alternatives/",
   "https://zudoworks.com/insights/zoho-workplace-vs-google-workspace/",
   "https://zudoworks.com/insights/mrp-vs-mrp-ii/",
-  "https://zudoworks.com/insights/zoho-campaigns-domain-authentication/"
+  "https://zudoworks.com/insights/zoho-campaigns-domain-authentication/",
+  "https://zudoworks.com/insights/zoho-support-and-maintenance/"
  ],
  "waves": [
   {
@@ -2122,6 +2123,86 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
    "notes": "Video 46.4 s (voice 41.9 s, 9 scenes). voice.py QC with scipy resample and character-level match; all lines 0.92+. Headless shell 1259 symlinked to 1243. Only article page and source committed; build drift restored. LinkedIn video captions carry the article link in text (Make scenario has no first-comment field).",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-12",
+    "links": 10,
+    "commit": "0794eaa7",
+    "note": "Reels, LinkedIn page and profile videos, all four carousels, Threads and Mastodon added; Google Business has no permalink line, as before."
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "zoho-support-and-maintenance",
+   "url": "https://zudoworks.com/insights/zoho-support-and-maintenance/",
+   "released_at": "2026-12-12T02:48:01+05:30",
+   "assets": "social/2026-12-12-zoho-support-and-maintenance/",
+   "assets_commit": "aa41ef3",
+   "youtube": {
+    "video": "XgbucslBjZI",
+    "short": "kXV0fuqyIlM",
+    "executions": [
+     "fc894f20663b418791846fe6176f26c6",
+     "1216300bf9d34d4f80cc565a1b2d5ea8"
+    ]
+   },
+   "page_video_added": true,
+   "page_commit": "0794eaa7",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "3a6ff32d72c54ee7a15836538e09c198",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "28a915ea760c4f0d9f0435e84769e4dd",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_page": {
+     "execution": "488cb09b72314840b2faf12d25c997b6",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_profile": {
+     "execution": "b46ce515c0ae4c6c88363c87272f1302",
+     "note": "SUCCESS; permalink at back-fill"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000154062",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000156115",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000156125",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000155090",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000153096",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000155100",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000155110",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover"
+    }
+   },
+   "geo_tags": "none (skipped; getSocialGeolocations has returned REQUIRED_PARAM_MISSING on earlier runs)",
+   "people_images": "none: Hugging Face ZeroGPU quota exhausted on 5 tries; 4 ElevenLabs portraits were generated (about 1,700 credits) but elevenlabsusercontent.com is blocked from the sandbox, so they could not be used. All assets use the no-people design.",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
+   "notes": "Video 49.8 s (voice 45.3 s, 9 scenes). voice.py now uses scipy resample (torch not installed) and character-level QC; all lines 0.97+. Headless shell 1259 symlinked to 1243. Only article pages and source committed; build drift restored. Local page check via Playwright request routing (http.server not permitted).",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
    "backfill_done": false
   }
  ],
@@ -2265,6 +2346,11 @@
    "date": "2026-12-11",
    "time_ist": "16:49-17:15",
    "result": "wave for zoho-campaigns-domain-authentication (released 2026-12-11 night); back-filled 10 links for mrp-vs-mrp-ii; mrpeasy-vs-odoo skipped (one wave per day)"
+  },
+  {
+   "date": "2026-12-12",
+   "time_ist": "16:48-17:12",
+   "result": "wave for zoho-support-and-maintenance (released 2026-12-12 night); back-filled 10 links for zoho-campaigns-domain-authentication; incoming-inspection skipped (one wave per day); no people images (HF quota, blocked ElevenLabs host)"
   }
  ],
  "skipped": [
@@ -2417,6 +2503,11 @@
    "url": "https://zudoworks.com/insights/mrpeasy-vs-odoo/",
    "released_at": "2026-12-10T17:51:09+05:30",
    "reason": "not the newest unprocessed release on 2026-12-11; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/incoming-inspection/",
+   "released_at": "2026-12-11T17:54:16+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-12; one wave per day"
   }
  ]
 }
