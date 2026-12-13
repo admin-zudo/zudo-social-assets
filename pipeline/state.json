@@ -2203,7 +2203,14 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
    "notes": "Video 49.8 s (voice 45.3 s, 9 scenes). voice.py now uses scipy resample (torch not installed) and character-level QC; all lines 0.97+. Headless shell 1259 symlinked to 1243. Only article pages and source committed; build drift restored. Local page check via Playwright request routing (http.server not permitted).",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
-   "backfill_done": false
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-13",
+    "links": 10,
+    "commit": "7d3c8f6e",
+    "note": "Sunday back-fill: Reels, LinkedIn page and profile videos, all four carousels (Instagram, Facebook, LinkedIn page, LinkedIn profile), Threads and Mastodon added; Google Business has no permalink line, as before. Lighthouse mobile SEO 100, no failed SEO checks; live fetch blocked from sandbox."
+   },
+   "zoho_carousels_published": true
   }
  ],
  "runs": [
@@ -2351,6 +2358,11 @@
    "date": "2026-12-12",
    "time_ist": "16:48-17:12",
    "result": "wave for zoho-support-and-maintenance (released 2026-12-12 night); back-filled 10 links for zoho-campaigns-domain-authentication; incoming-inspection skipped (one wave per day); no people images (HF quota, blocked ElevenLabs host)"
+  },
+  {
+   "date": "2026-12-13",
+   "time_ist": "16:47-17:10",
+   "result": "Sunday: no wave (no build, no posting); back-filled 10 links for zoho-support-and-maintenance (Lighthouse mobile SEO 100). New articles left unprocessed for Monday."
   }
  ],
  "skipped": [
