@@ -1,0 +1,40 @@
+{
+ "lines": [
+  {
+   "say": "Most Deluge bugs are really type errors. Here are all ten types.",
+   "show": "Most Deluge bugs are really type errors. Here are all 10 types."
+  },
+  {
+   "say": "Text, number, decimal, boolean, date time, time, list, key value, collection and file.",
+   "show": "Text, number, decimal, boolean, date-time, time, list, key-value, collection and file."
+  },
+  {
+   "say": "Null is not one of them. It belongs to no data type at all.",
+   "show": "Null is not one of them. It belongs to no data type at all."
+  },
+  {
+   "say": "No declarations. Text in double quotes, dates in single quotes, booleans in none.",
+   "show": "No declarations. Text in double quotes, dates in single quotes, booleans in none."
+  },
+  {
+   "say": "To Long cuts off decimals. It never rounds. Keep money as a decimal.",
+   "show": "toLong cuts off decimals. It never rounds. Keep money as a decimal."
+  },
+  {
+   "say": "The same date can read as May, or June. Write the month as a word.",
+   "show": "The same date can read as May, or June. Write the month as a word."
+  },
+  {
+   "say": "A lookup field holds a record ID, not a name. Compare it with text and the script fails.",
+   "show": "A lookup field holds a record ID, not a name. Compare it with text and the script fails."
+  },
+  {
+   "say": "Check for null, blank or non numeric text before you convert.",
+   "show": "Check for null, blank or non-numeric text before you convert."
+  },
+  {
+   "say": "One variable, one type. Read the full guide at zudo works dot com.",
+   "show": "One variable, one type. Read the full guide at zudoworks.com."
+  }
+ ]
+}
