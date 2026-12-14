@@ -25,7 +25,8 @@
   "https://zudoworks.com/insights/zoho-workplace-vs-google-workspace/",
   "https://zudoworks.com/insights/mrp-vs-mrp-ii/",
   "https://zudoworks.com/insights/zoho-campaigns-domain-authentication/",
-  "https://zudoworks.com/insights/zoho-support-and-maintenance/"
+  "https://zudoworks.com/insights/zoho-support-and-maintenance/",
+  "https://zudoworks.com/insights/deluge-data-types/"
  ],
  "waves": [
   {
@@ -2211,6 +2212,80 @@
     "note": "Sunday back-fill: Reels, LinkedIn page and profile videos, all four carousels (Instagram, Facebook, LinkedIn page, LinkedIn profile), Threads and Mastodon added; Google Business has no permalink line, as before. Lighthouse mobile SEO 100, no failed SEO checks; live fetch blocked from sandbox."
    },
    "zoho_carousels_published": true
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "deluge-data-types",
+   "url": "https://zudoworks.com/insights/deluge-data-types/",
+   "released_at": "2026-12-14T02:53:31+05:30",
+   "assets": "social/2026-12-14-deluge-data-types/",
+   "assets_commit": "5e61676",
+   "youtube": {
+    "video": "oOKyqn72OBY",
+    "short": "41ez1H08xMU",
+    "executions": [
+     "b075fef3129f4343820c25943f773ceb",
+     "35cbd6fadeef4a0eaed1b2be7aea2977"
+    ]
+   },
+   "page_video_added": true,
+   "page_commit": "df81893a",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "516da5dd849645308e045823a937f409",
+     "note": "SUCCESS (call returned Bad Gateway; no retry); permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "8eb17979de374adb8c058db97395a0c9",
+     "note": "SUCCESS (call returned Bad Gateway; no retry); permalink at back-fill"
+    },
+    "linkedin_page": {
+     "execution": "7e6b824c96cf42649b2931e493734005",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_profile": {
+     "execution": "5e1ff85225514d0490bb75220c779d8c",
+     "note": "SUCCESS; permalink at back-fill"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000156142",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000159007",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000154076",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000159017",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000153111",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000154086",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000159027",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover; API rejects call_to_action (EXTRA_KEY_FOUND_IN_JSON)"
+    }
+   },
+   "geo_tags": "none (skipped; getSocialGeolocations has returned REQUIRED_PARAM_MISSING on earlier runs)",
+   "people_images": "4 fresh Hugging Face Z-Image portraits; one rejected for a brand logo on the laptop and regenerated; Reels use the no-people render",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
+   "notes": "Video 49.1 s (voice 44.6 s, 9 scenes). Voice QC all lines 0.97+ after respelling two lines that only scored low on digits vs words. check_overlap NO OVERLAP (video and all 16 slides). Make YouTube runs returned no outputs; IDs read from Zoho Social's YouTube feed. Three Zoho uploads timed out and were re-uploaded. LinkedIn video captions carry the article link in the text (Make has no first comment). Headless shell 1259 symlinked to 1243. Only article page and source committed; build drift restored.",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": false
   }
  ],
  "runs": [
@@ -2363,6 +2438,11 @@
    "date": "2026-12-13",
    "time_ist": "16:47-17:10",
    "result": "Sunday: no wave (no build, no posting); back-filled 10 links for zoho-support-and-maintenance (Lighthouse mobile SEO 100). New articles left unprocessed for Monday."
+  },
+  {
+   "date": "2026-12-14",
+   "time_ist": "16:47-17:12",
+   "result": "wave for deluge-data-types (released 2026-12-14 night); no back-fill needed (zoho-support-and-maintenance done on 13 Dec); first-article-inspection, zoho-crm-vibe and zoho-crm-vs-pipedrive skipped (one wave per day)"
   }
  ],
  "skipped": [
@@ -2520,6 +2600,21 @@
    "url": "https://zudoworks.com/insights/incoming-inspection/",
    "released_at": "2026-12-11T17:54:16+05:30",
    "reason": "not the newest unprocessed release on 2026-12-12; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/first-article-inspection/",
+   "released_at": "2026-12-13T18:03:58+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-14; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/zoho-crm-vibe/",
+   "released_at": "2026-12-13T02:48:41+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-14; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/zoho-crm-vs-pipedrive/",
+   "released_at": "2026-12-12T17:48:18+05:30",
+   "reason": "older than 48 hours on 2026-12-14 and not the newest; one wave per day"
   }
  ]
 }
