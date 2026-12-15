@@ -1,0 +1,11 @@
+{"lines":[
+{"say":"Most Zoho CRM API projects fail before one record moves.","show":"Most Zoho CRM API projects fail before one record moves."},
+{"say":"Step one. Register a client. A Self Client suits one company.","show":"Step 1. Register a client. A Self Client suits one company."},
+{"say":"Step two. Pick narrow scopes, then get a grant code. It is single use.","show":"Step 2. Pick narrow scopes, then get a grant code. It is single-use."},
+{"say":"Access tokens last one hour. Refresh tokens last until revoked.","show":"Access tokens last one hour. Refresh tokens last until revoked."},
+{"say":"Tokens only work in your account's data centre. Never hard code a domain.","show":"Tokens only work in your account's data centre. Never hard-code a domain."},
+{"say":"Send the header Zoho oh auth token, with that exact prefix.","show":"Send the header Zoho-oauthtoken, with that exact prefix."},
+{"say":"Reads return two hundred records. Page tokens reach one hundred thousand.","show":"Reads return 200 records. Page tokens reach 100,000."},
+{"say":"Write with upserts, a hundred records a call. Check every status.","show":"Write with upserts, 100 records a call. Check every status."},
+{"say":"One refresh token per integration. Full guide at zudo works dot com.","show":"One refresh token per integration. Full guide at zudoworks.com."}
+]}
