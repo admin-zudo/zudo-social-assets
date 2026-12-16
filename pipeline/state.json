@@ -27,7 +27,8 @@
   "https://zudoworks.com/insights/zoho-campaigns-domain-authentication/",
   "https://zudoworks.com/insights/zoho-support-and-maintenance/",
   "https://zudoworks.com/insights/deluge-data-types/",
-  "https://zudoworks.com/insights/zoho-crm-api/"
+  "https://zudoworks.com/insights/zoho-crm-api/",
+  "https://zudoworks.com/insights/zoho-inventory-vs-cin7/"
  ],
  "waves": [
   {
@@ -2377,6 +2378,97 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
    "notes": "Video 48.9 s (voice 44.4 s, 9 scenes). Voice QC all lines 0.91+ (voice.py NUMX extended in work copy for 100/200/100000). check_overlap NO OVERLAP (video and 16 slides). Make YouTube runs returned no outputs; IDs read from Zoho Social YouTube feed. jsDelivr now refuses the main branch (repo package over 50 MB): LinkedIn videos need a small ref.",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-16",
+    "links_added": [
+     "instagram_reel",
+     "facebook_reel",
+     "linkedin_page",
+     "linkedin_profile",
+     "instagram_carousel",
+     "facebook_carousel",
+     "linkedin_page_carousel",
+     "linkedin_profile_carousel",
+     "threads",
+     "mastodon"
+    ],
+    "page_commit": "8c203853",
+    "note": "Google Business post has no public permalink"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "zoho-inventory-vs-cin7",
+   "url": "https://zudoworks.com/insights/zoho-inventory-vs-cin7/",
+   "released_at": "2026-12-16T02:53:36+05:30",
+   "assets": "social/2026-12-16-zoho-inventory-vs-cin7/",
+   "assets_commit": "f281784",
+   "youtube": {
+    "video": "ij0E9egBpWk",
+    "short": "AcaUy_-CO00",
+    "executions": [
+     "3e1bc4cf81e342268ad252ab96a9598e",
+     "f3b9e12ec4fb4d21a5b2dd341258cdd0"
+    ]
+   },
+   "page_video_added": true,
+   "page_commit": "9b92e084",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "999a830a46fd49e09f8b19e0bc58a0cc",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "eb1d106791024babae7e60c4d224c5db",
+     "note": "SUCCESS; permalink at back-fill"
+    },
+    "linkedin_page": {
+     "execution": "64dfaf2dc4524bcea6ce8142cb352638",
+     "note": "SUCCESS via jsDelivr commit 8674467 (orphan commit on claude/laughing-allen-c0n06p)"
+    },
+    "linkedin_profile": {
+     "execution": "4185feee4d9c4250aeff8c6cd4b87c05",
+     "note": "SUCCESS via same jsDelivr commit URL"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000165027",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000166045",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000164021",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000164031",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000166055",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000166065",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000166075",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover; API rejects call_to_action (EXTRA_KEY_FOUND_IN_JSON)"
+    }
+   },
+   "geo_tags": "none (skipped; getSocialGeolocations has failed on earlier runs)",
+   "people_images": "4 fresh Hugging Face Z-Image portraits, all accepted first time; Reels use the no-people render",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
+   "notes": "Video 46.4 s (voice 41.9 s, 8 scenes). Voice QC all sentences 0.91+ after respelling Cin7 as 'Sin seven' and saying FEFO as 'first expired, first out'. check_overlap NO OVERLAP (video and 16 slides). YouTube IDs read from Zoho Social YouTube feed. One Zoho upload timed out and was re-uploaded. Headless shell 1259 symlinked to 1243. Only article page and source committed; build drift restored.",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
    "backfill_done": false
   }
  ],
@@ -2540,6 +2632,11 @@
    "date": "2026-12-15",
    "time_ist": "16:47-17:12",
    "result": "wave for zoho-crm-api (released 2026-12-15 night); back-filled 10 links for deluge-data-types; katana-vs-fishbowl skipped (one wave per day)"
+  },
+  {
+   "date": "2026-12-16",
+   "time_ist": "16:47-17:20",
+   "result": "wave for zoho-inventory-vs-cin7 (released 2026-12-16 night); back-filled 10 links for zoho-crm-api; ai-purchase-orders-manufacturing skipped (one wave per day)"
   }
  ],
  "skipped": [
@@ -2717,6 +2814,11 @@
    "url": "https://zudoworks.com/insights/katana-vs-fishbowl/",
    "released_at": "2026-12-14T17:55:06+05:30",
    "reason": "not the newest unprocessed release on 2026-12-15; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/ai-purchase-orders-manufacturing/",
+   "released_at": "2026-12-15T17:53:02+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-16; one wave per day"
   }
  ]
 }
