@@ -28,7 +28,8 @@
   "https://zudoworks.com/insights/zoho-support-and-maintenance/",
   "https://zudoworks.com/insights/deluge-data-types/",
   "https://zudoworks.com/insights/zoho-crm-api/",
-  "https://zudoworks.com/insights/zoho-inventory-vs-cin7/"
+  "https://zudoworks.com/insights/zoho-inventory-vs-cin7/",
+  "https://zudoworks.com/insights/types-of-bill-of-materials/"
  ],
  "waves": [
   {
@@ -2469,6 +2470,99 @@
    "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
    "notes": "Video 46.4 s (voice 41.9 s, 8 scenes). Voice QC all sentences 0.91+ after respelling Cin7 as 'Sin seven' and saying FEFO as 'first expired, first out'. check_overlap NO OVERLAP (video and 16 slides). YouTube IDs read from Zoho Social YouTube feed. One Zoho upload timed out and was re-uploaded. Headless shell 1259 symlinked to 1243. Only article page and source committed; build drift restored.",
    "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-17",
+    "links_added": [
+     "instagram_reel",
+     "facebook_reel",
+     "linkedin_page",
+     "linkedin_profile",
+     "instagram_carousel",
+     "facebook_carousel",
+     "linkedin_page_carousel",
+     "linkedin_profile_carousel",
+     "threads",
+     "mastodon"
+    ],
+    "page_commit": "7d8ab517",
+    "note": "Google Business post has no public permalink"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "types-of-bill-of-materials",
+   "url": "https://zudoworks.com/insights/types-of-bill-of-materials/",
+   "released_at": "2026-12-17T02:54:19+05:30",
+   "assets": "social/2026-12-17-types-of-bill-of-materials/",
+   "assets_commit": "3e8d47f",
+   "youtube": {
+    "video": "WretesSpr6s",
+    "short": "V-TlJmxrEkg",
+    "executions": [
+     "a823b2d19fb64e4e9c6454c0be43b7a3",
+     "6772a6336f5f4d1593b99884e34fa3cc"
+    ],
+    "failed_first_try": "85e19ecd16f040a9bbbfae062117a20d (v916.mp4 5.35 MB over Make free-plan 5 MB file limit; retried with v916_yt.mp4 4.8 MB)"
+   },
+   "page_video_added": true,
+   "page_commit": "7d8ab517",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "9129b6ac27ff40d4bfbc18870036fba8",
+     "url": "https://www.instagram.com/reel/DhDFl26hRCu/"
+    },
+    "facebook_reel": {
+     "execution": "fa920365965f4c6987a630b2cecea093",
+     "url": "https://www.facebook.com/reel/1842134906989386/"
+    },
+    "linkedin_page": {
+     "execution": "dc52e6b754e344c7bbcca57fdadd53b8",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539293028948209664",
+     "note": "jsDelivr from commit 487cc03 (video-only fast-forward commit on claude/laughing-allen-2fw7oq)"
+    },
+    "linkedin_profile": {
+     "execution": "e24e74dd15164216b9cc120a6bf0c584",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539293121369706497"
+    }
+   },
+   "zoho_schedules": {
+    "instagram": {
+     "id": "426275000000170006",
+     "time_ist": "19:05"
+    },
+    "linkedin_page": {
+     "id": "426275000000173006",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000172006",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000170016",
+     "time_ist": "20:35"
+    },
+    "threads": {
+     "id": "426275000000171006",
+     "time_ist": "21:05"
+    },
+    "mastodon": {
+     "id": "426275000000170026",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000171016",
+     "time_ist": "22:05",
+     "note": "link_preview with amber cover"
+    }
+   },
+   "geo_tags": "none (skipped; getSocialGeolocations has failed on earlier runs)",
+   "people_images": "4 fresh Hugging Face Z-Image portraits, all accepted first time; Reels use the no-people render",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, no failed SEO checks",
+   "notes": "Video 49.5 s (voice 45.1 s, 9 scenes). Voice QC all sentences 0.91+. check_overlap NO OVERLAP (video and 4 slides x 4 themes). YouTube IDs read from Zoho Social YouTube feed. Only article pages and source committed; build date drift restored.",
+   "status": "YouTube video and Short, Instagram and Facebook Reels, LinkedIn page and profile videos posted; 7 carousels scheduled",
    "backfill_done": false
   }
  ],
@@ -2637,6 +2731,11 @@
    "date": "2026-12-16",
    "time_ist": "16:47-17:20",
    "result": "wave for zoho-inventory-vs-cin7 (released 2026-12-16 night); back-filled 10 links for zoho-crm-api; ai-purchase-orders-manufacturing skipped (one wave per day)"
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "16:49-17:20",
+   "result": "wave for types-of-bill-of-materials (released 2026-12-17 night); back-filled 10 links for zoho-inventory-vs-cin7; manufacturing-work-order skipped (one wave per day)"
   }
  ],
  "skipped": [
@@ -2819,6 +2918,11 @@
    "url": "https://zudoworks.com/insights/ai-purchase-orders-manufacturing/",
    "released_at": "2026-12-15T17:53:02+05:30",
    "reason": "not the newest unprocessed release on 2026-12-16; one wave per day"
+  },
+  {
+   "url": "https://zudoworks.com/insights/manufacturing-work-order/",
+   "released_at": "2026-12-16T17:48:58+05:30",
+   "reason": "not the newest unprocessed release on 2026-12-17; one wave per day"
   }
  ]
 }
