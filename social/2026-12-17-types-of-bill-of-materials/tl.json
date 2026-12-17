@@ -1,0 +1,47 @@
+[
+ {
+  "text": "Bill of materials sounds like one list. You'll meet ten types.",
+  "start": 0.35,
+  "end": 4.13
+ },
+ {
+  "text": "By stage: engineering as designed, manufacturing as built, sales as ordered, service as repaired.",
+  "start": 4.57,
+  "end": 10.52
+ },
+ {
+  "text": "By structure: single-level, multi-level and the indented view.",
+  "start": 10.96,
+  "end": 14.54
+ },
+ {
+  "text": "A phantom kit is never stocked. The job just calls for its parts.",
+  "start": 14.98,
+  "end": 19.01
+ },
+ {
+  "text": "Planning BOMs split a forecast. Configurable BOMs pick options per order.",
+  "start": 19.45,
+  "end": 23.96
+ },
+ {
+  "text": "Example: 25 cabinets, 8% scrap. 24.3 m\u00b2 of sheet.",
+  "start": 24.4,
+  "end": 30.13
+ },
+ {
+  "text": "Never buy from the engineering BOM. It leaves out sheet, wire and powder.",
+  "start": 30.57,
+  "end": 34.9
+ },
+ {
+  "text": "Most small shops need one manufacturing BOM per part, under revision control.",
+  "start": 35.34,
+  "end": 40.17
+ },
+ {
+  "text": "Which types do you use? Full guide at zudoworks.com.",
+  "start": 40.61,
+  "end": 44.62
+ }
+]

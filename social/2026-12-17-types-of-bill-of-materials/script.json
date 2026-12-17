@@ -1,0 +1,11 @@
+{"lines":[
+{"say":"Bill of materials sounds like one list. You'll meet ten types.","show":"Bill of materials sounds like one list. You'll meet ten types."},
+{"say":"By stage: engineering as designed, manufacturing as built, sales as ordered, service as repaired.","show":"By stage: engineering as designed, manufacturing as built, sales as ordered, service as repaired."},
+{"say":"By structure: single level, multi level, and the indented view.","show":"By structure: single-level, multi-level and the indented view."},
+{"say":"A phantom kit is never stocked. The job just calls for its parts.","show":"A phantom kit is never stocked. The job just calls for its parts."},
+{"say":"Planning bills split a forecast. Configurable bills pick options per order.","show":"Planning BOMs split a forecast. Configurable BOMs pick options per order."},
+{"say":"Example: twenty five cabinets, eight percent scrap. Twenty four point three square metres of sheet.","show":"Example: 25 cabinets, 8% scrap. 24.3 m² of sheet."},
+{"say":"Never buy from the engineering bill. It leaves out sheet, wire and powder.","show":"Never buy from the engineering BOM. It leaves out sheet, wire and powder."},
+{"say":"Most small shops need one manufacturing bill per part, under revision control.","show":"Most small shops need one manufacturing BOM per part, under revision control."},
+{"say":"Which types do you use? Full guide at zudo works dot com.","show":"Which types do you use? Full guide at zudoworks.com."}
+]}
