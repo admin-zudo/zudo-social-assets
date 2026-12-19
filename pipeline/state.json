@@ -2652,7 +2652,24 @@
    "geo_tags": "none (skipped; getSocialGeolocations has failed on earlier runs)",
    "notes": "Video 49.9 s (voice 45.5 s, 9 scenes). Voice QC all sentences 0.91+. check_overlap NO OVERLAP (video and 16 slides). v916.mp4 5.15 MB, under Make's 5 MB file limit. No 18 Dec night release in .article-releases.json, so the 17 Dec evening article was used. zudoworks.com not reachable from sandbox (WebFetch and logo download); logo taken from the website repo; Lighthouse SEO 100 on the live page. Headless shell 1259 symlinked to 1243.",
    "status": "complete: YouTube video and Short, page updated, 2 Reels and 2 LinkedIn videos posted, 7 carousels scheduled",
-   "backfill_done": false
+   "backfill_done": true,
+   "backfill": {
+    "date": "2026-12-19",
+    "links_added": [
+     "instagram_reel",
+     "facebook_reel",
+     "linkedin_page",
+     "linkedin_profile",
+     "instagram_carousel",
+     "facebook_carousel",
+     "linkedin_page_carousel",
+     "linkedin_profile_carousel",
+     "threads",
+     "mastodon"
+    ],
+    "page_commit": "c03c52f9",
+    "note": "Google Business post has no public permalink"
+   }
   }
  ],
  "runs": [
@@ -2830,6 +2847,11 @@
    "date": "2026-12-18",
    "time_ist": "16:49-17:20",
    "result": "wave for katana-vs-odoo (released 2026-12-17 evening); back-filled 10 links for types-of-bill-of-materials"
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "16:49-17:10",
+   "result": "no new article (newest release in .article-releases.json is katana-vs-odoo, 17 Dec evening, already processed; no release on 18 Dec or 19 Dec night); no wave; back-filled 10 links for katana-vs-odoo"
   }
  ],
  "skipped": [
