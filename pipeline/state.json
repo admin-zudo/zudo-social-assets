@@ -2852,6 +2852,11 @@
    "date": "2026-12-19",
    "time_ist": "16:49-17:10",
    "result": "no new article (newest release in .article-releases.json is katana-vs-odoo, 17 Dec evening, already processed; no release on 18 Dec or 19 Dec night); no wave; back-filled 10 links for katana-vs-odoo"
+  },
+  {
+   "date": "2026-12-20",
+   "time_ist": "16:50-16:55",
+   "result": "Sunday: no wave (no build, no posting); no new article (newest release in .article-releases.json is still katana-vs-odoo, 17 Dec evening, already processed; no release since); no back-fill due (katana-vs-odoo back-filled 19 Dec)"
   }
  ],
  "skipped": [
