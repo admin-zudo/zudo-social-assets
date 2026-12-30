@@ -30,7 +30,8 @@
   "https://zudoworks.com/insights/zoho-crm-api/",
   "https://zudoworks.com/insights/zoho-inventory-vs-cin7/",
   "https://zudoworks.com/insights/types-of-bill-of-materials/",
-  "https://zudoworks.com/insights/katana-vs-odoo/"
+  "https://zudoworks.com/insights/katana-vs-odoo/",
+  "https://zudoworks.com/insights/zoho-creator-custom-domain/"
  ],
  "waves": [
   {
@@ -2670,6 +2671,76 @@
     "page_commit": "c03c52f9",
     "note": "Google Business post has no public permalink"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "zoho-creator-custom-domain",
+   "url": "https://zudoworks.com/insights/zoho-creator-custom-domain/",
+   "released_at": "2026-12-30T11:44:24+05:30",
+   "assets": "social/2026-12-30-zoho-creator-custom-domain/",
+   "assets_commit": "49091de",
+   "youtube": {
+    "video": "Hb38848xqXA",
+    "short": "G6NuL3CBNwY",
+    "executions": [
+     "6c4a7eec490e43639463fa3611f84fa3",
+     "8b9a72e9255a4e70a3b45737d79722bf"
+    ]
+   },
+   "page_video_added": true,
+   "page_commit": "6da22bc",
+   "make_posts": {
+    "instagram_reel": {
+     "execution": "04d9d0bb64cc4a0cbb5f6525693bfe4f",
+     "note": "Make SUCCESS; not confirmed on Instagram because the Zoho token is expired; permalink at back-fill"
+    },
+    "facebook_reel": {
+     "execution": "d44f74cf66de41768abbc3c8364387b5",
+     "url": "https://www.facebook.com/reel/1910350853473250/"
+    },
+    "linkedin_page": {
+     "execution": "43f6f6e45e3440319c854d8f73ef70c3",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544002639508819968",
+     "note": "jsDelivr from commit af076ed (video-only orphan commit on claude/laughing-allen-9wdc03)"
+    },
+    "linkedin_profile": {
+     "execution": "022f6c9e128e478a978d6ce1659f11bb",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544002687705616384"
+    }
+   },
+   "zoho_schedules": {
+    "linkedin_page": {
+     "id": "426275000000188007",
+     "time_ist": "19:35"
+    },
+    "linkedin_profile": {
+     "id": "426275000000192006",
+     "time_ist": "20:05"
+    },
+    "facebook": {
+     "id": "426275000000190006",
+     "time_ist": "20:35"
+    },
+    "mastodon": {
+     "id": "426275000000188017",
+     "time_ist": "21:35"
+    },
+    "google_business": {
+     "id": "426275000000191007",
+     "time_ist": "22:05",
+     "note": "call_to_action LEARN_MORE accepted this time"
+    }
+   },
+   "not_scheduled": {
+    "instagram": "Zoho: Token expired for this network; Arun must reconnect",
+    "threads": "Zoho: Token expired for this network; Arun must reconnect"
+   },
+   "geo_tags": "none (getSocialGeolocations: REQUIRED_PARAM_MISSING)",
+   "lighthouse_seo": 100,
+   "live_check": "WebFetch cannot reach zudoworks.com from sandbox; Lighthouse mobile SEO 100, accessibility 100, performance 95",
+   "notes": "Video 43.0 s (voice 38.5 s, 9 scenes). Voice QC all 0.97+. check_overlap NO OVERLAP. Since the 28 Dec redesign the page is edited with tools/seo/article.py edit + ship, and the template needs a local thumbnail Asset/img/video-thumbs/<video id>.jpg (480x360), which must exist BEFORE article.py edit; made here from a v169.mp4 frame. IndexNow ping failed (sandbox network). LinkedIn video captions point to the Insights section because Make adds no first comment.",
+   "status": "YouTube video and Short, page updated, 2 Reels and 2 LinkedIn videos posted, 5 carousels scheduled, Instagram and Threads carousels not scheduled (expired Zoho tokens)",
+   "backfill_done": false
   }
  ],
  "runs": [
@@ -2902,6 +2973,11 @@
    "date": "2026-12-29",
    "time_ist": "16:50-16:55",
    "result": "no new article (newest release in .article-releases.json is still katana-vs-odoo, 17 Dec evening, already processed and older than 48 h; no insights page in the repo has a datePublished after 17 Dec); no wave; no back-fill due (katana-vs-odoo back-filled 19 Dec); all 31 earlier article pages still carry their VideoObject and Watch and share section after the 28 Dec page speed changes (checked in the repo)"
+  },
+  {
+   "date": "2026-12-30",
+   "time_ist": "16:49-17:07",
+   "result": "wave for zoho-creator-custom-domain (released 2026-12-30 morning); no back-fill due; Instagram and Threads carousels not scheduled (expired Zoho tokens)"
   }
  ],
  "skipped": [
