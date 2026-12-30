@@ -1,3 +1,12 @@
+# STOPPED by Arun, 30 December 2026, 20:48 IST
+
+His order: "stop everything, don't post anywhere from now on, stop every schedule in all our social media platforms."
+
+**Every run ends here.** Make nothing, upload nothing (YouTube too), post nothing, schedule nothing in Zoho Social, do not switch the Make scenarios or the GitHub timer on again, change no page. Send no Telegram message. Finish with one sentence: "Stopped by Arun on 30 December 2026."
+This stays until Arun himself says that posting may start again and this block is taken out.
+
+---
+
 # Zudo Works – Article Social Pack: daily playbook
 
 Agreed with Arun (Arunkumar V, CTO) on 12 November 2026. Every run follows this file from top to bottom, on its own, without asking anything.

@@ -1,0 +1,93 @@
+[
+ {
+  "schedule_time": 1798646700000,
+  "type": "schedule",
+  "repetition": null,
+  "messages": [
+   {
+    "text": "Live Zoho Creator apps can now sit on your own subdomain. You add a CNAME, Zoho verifies it and issues the certificate in roughly 3 to 5 business days. Permalinks and embeds keep Zoho's domain for now, and hard-coded links in scripts are left as they are.\n\nNotes and a grep one-liner to find those links: https://zudoworks.com/insights/zoho-creator-custom-domain/\n\n#ZohoCreator #LowCode #DNS",
+    "networks": [
+     "mastodon"
+    ],
+    "images": [
+     "amber_1.jpg",
+     "amber_2.jpg",
+     "amber_3.jpg",
+     "amber_4.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "schedule_time": 1798648500000,
+  "type": "schedule",
+  "repetition": null,
+  "messages": [
+   {
+    "text": "Want your Zoho Creator app to open at your own web address? Zoho added this for live apps in December 2026. Our new guide explains how it differs from the portal and e-mail domain settings, which version and plans have it, how to add the CNAME record, how long the certificate takes, and which links keep a Zoho address. It includes a checklist to work through before you switch. Checked against Zoho's own pages on 30 December 2026.",
+    "networks": [
+     "googlemybusiness"
+    ],
+    "images": [
+     "amber_1.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "schedule_time": 1799956800000,
+  "type": "repeat",
+  "repetition": {
+   "is_skip_month": false,
+   "repetition_start_time": 1792008000000,
+   "repetition_end_time": 1805221799000,
+   "repetition_type": "monthly"
+  },
+  "messages": [
+   {
+    "text": "Simplify manufacturing with smarter workflows.\n\nConnect production, inventory, and orders with Zudo Works.\n\nExplore more: https://zurl.co/y4ID0\n\n#ManufacturingAutomation #ZohoCreator #ManufacturingSoftware\n",
+    "networks": [
+     "facebookpage",
+     "twitter",
+     "linkedinprofile",
+     "linkedinpage",
+     "instagram",
+     "googlemybusiness",
+     "mastodon",
+     "threadsbyig"
+    ],
+    "images": [
+     "1000110685.png"
+    ]
+   }
+  ]
+ },
+ {
+  "schedule_time": 1799995440000,
+  "type": "repeat",
+  "repetition": {
+   "is_skip_month": false,
+   "repetition_start_time": 1791960240000,
+   "repetition_end_time": 1805135399000,
+   "repetition_type": "monthly"
+  },
+  "messages": [
+   {
+    "text": "Your factory deserves smarter workflows. \n\nZudo Works helps manufacturers simplify operations with Zoho solutions, custom software, and business automation.\n\n#ZudoWorks #ManufacturingAutomation #Zoho #BusinessAutomation #ManufacturingSoftware #softwaredevelopment #zohocreator\n",
+    "networks": [
+     "facebookpage",
+     "twitter",
+     "linkedinprofile",
+     "linkedinpage",
+     "instagram",
+     "googlemybusiness",
+     "mastodon",
+     "threadsbyig"
+    ],
+    "images": [
+     "png_EditedImage_1791958602210_4858467290944861850.png"
+    ]
+   }
+  ]
+ }
+]
