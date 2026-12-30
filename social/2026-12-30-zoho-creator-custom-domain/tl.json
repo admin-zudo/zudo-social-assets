@@ -1,0 +1,47 @@
+[
+ {
+  "text": "Zoho Creator apps can now open at your own web address.",
+  "start": 0.35,
+  "end": 3.72
+ },
+ {
+  "text": "Careful. Creator has three domain settings: apps, portals and e-mail.",
+  "start": 4.16,
+  "end": 8.79
+ },
+ {
+  "text": "The new one is for live apps, and it needs Creator 6.",
+  "start": 9.23,
+  "end": 12.24
+ },
+ {
+  "text": "Enterprise includes it. Other paid plans need an add-on.",
+  "start": 12.68,
+  "end": 16.35
+ },
+ {
+  "text": "Pick a subdomain, add one CNAME record, then click Verify.",
+  "start": 16.79,
+  "end": 20.37
+ },
+ {
+  "text": "Now wait. The certificate takes about 3 to 5 business days.",
+  "start": 20.81,
+  "end": 24.97
+ },
+ {
+  "text": "Published and embedded forms stay on Zoho's address for now.",
+  "start": 25.41,
+  "end": 28.82
+ },
+ {
+  "text": "Full links in your scripts won't rewrite themselves. List them first.",
+  "start": 29.26,
+  "end": 33.32
+ },
+ {
+  "text": "Which setting do you need? Read the full guide at zudoworks.com.",
+  "start": 33.76,
+  "end": 38.09
+ }
+]

@@ -1,0 +1,11 @@
+{"lines":[
+{"say":"Zoho Creator apps can now open at your own web address.","show":"Zoho Creator apps can now open at your own web address."},
+{"say":"Careful. Creator has three domain settings: apps, portals and email.","show":"Careful. Creator has three domain settings: apps, portals and e-mail."},
+{"say":"The new one is for live apps, and it needs Creator 6.","show":"The new one is for live apps, and it needs Creator 6."},
+{"say":"Enterprise includes it. Other paid plans need an add-on.","show":"Enterprise includes it. Other paid plans need an add-on."},
+{"say":"Pick a subdomain, add one C name record, then click verify.","show":"Pick a subdomain, add one CNAME record, then click Verify."},
+{"say":"Now wait. The certificate takes about three to five business days.","show":"Now wait. The certificate takes about 3 to 5 business days."},
+{"say":"Published and embedded forms stay on Zoho's address for now.","show":"Published and embedded forms stay on Zoho's address for now."},
+{"say":"Full links in your scripts won't rewrite themselves. List them first.","show":"Full links in your scripts won't rewrite themselves. List them first."},
+{"say":"Which setting do you need? Read the full guide at zudo works dot com.","show":"Which setting do you need? Read the full guide at zudoworks.com."}
+]}
