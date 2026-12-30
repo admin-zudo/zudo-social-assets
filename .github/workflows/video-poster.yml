@@ -4,21 +4,16 @@ name: Video poster
 # Plain script, no AI. Runs at :23 and :53 UTC (= :53 and :23 IST),
 # and once whenever the poster script or this file changes.
 
+# PAUSED by Arun, 30 December 2026, 20:48 IST: "stop everything, don't post anywhere from now on".
+# The timer (cron "23,53 * * * *") and the start after a change were taken out. Put them back only when he says so.
 on:
-  schedule:
-    - cron: "23,53 * * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "post = post due videos, check = only test the Make connection"
-        default: post
+        description: "check = only test the Make connection"
+        default: check
         type: choice
-        options: [post, check]
-  push:
-    branches: [main]
-    paths:
-      - tools/video_poster.py
-      - .github/workflows/video-poster.yml
+        options: [check]
 
 permissions:
   contents: write
